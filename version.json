@@ -1,7 +1,7 @@
 {
-  "versionCode": 1,
-  "versionName": "1.1",
+  "versionCode": 3,
+  "versionName": "1.2",
   "forceUpdate": false,
-  "releaseNotes": "DCU Bus initial release",
+  "releaseNotes": "Minor update. moderators Pnael not fixed",
   "apkUrl": "https://github.com/SadaShundori/dcubus-update/releases/download/v2/app-release.apk"
 }
