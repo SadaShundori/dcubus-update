@@ -2,33 +2,6 @@
   "versionCode": 2,
   "versionName": "1.2",
   "forceUpdate": false,
-  "releaseNotes": " --Major Updates--
-  
---Profile & Navigation--
- Detailed profile back flow // Complaint box navigation stability
-  
---Theme & Live Screen--
-Animated dark/light mode switch // Live screen animations // Sound effects integration
-  
---Bus Rules--
-Search and filter rules sheet // Show all and collapse all controls
-
---Account & Bus Switching--
-Logout confirmation // Bus switching and logout in detailed profile
-
---Moderators & Crew--
-Moderator and crew list separation
-
-  
----Minor Updates
-
---Profile Info--
-Local profile edit and reset .. Dynamic notice badge
-
---Footer & Layout--
-Footer and credit line polish
-
---Complaints & Notices--
-Complaint submission and notice modal hardening",
+  "releaseNotes": "--Major Updates--\n\n--Profile & Navigation--\nDetailed profile back flow // Complaint box navigation stability\n\n--Theme & Live Screen--\nAnimated dark/light mode switch // Live screen animations // Sound effects integration\n\n--Bus Rules--\nSearch and filter rules sheet // Show all and collapse all controls\n\n--Account & Bus Switching--\nLogout confirmation // Bus switching and logout in detailed profile\n\n--Moderators & Crew--\nModerator and crew list separation\n\n---Minor Updates---\n\n--Profile Info--\nLocal profile edit and reset .. Dynamic notice badge\n\n--Footer & Layout--\nFooter and credit line polish\n\n--Complaints & Notices--\nComplaint submission and notice modal hardening",
   "apkUrl": "https://github.com/SadaShundori/dcubus-update/releases/download/v2/app-release.apk"
 }
