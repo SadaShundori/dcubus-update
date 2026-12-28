@@ -4,41 +4,31 @@
   "forceUpdate": false,
   "releaseNotes": "
 --Major Updates--
+  
 --Profile & Navigation--
- Detailed profile back flow
-Complaint box navigation stability
-
+ Detailed profile back flow // Complaint box navigation stability
+  
 --Theme & Live Screen--
-Animated dark/light mode switch
-Live screen animations
-Sound effects integration
-
-
+Animated dark/light mode switch // Live screen animations // Sound effects integration
+  
 --Bus Rules--
-Search and filter rules sheet
-Show all and collapse all controls
-
+Search and filter rules sheet // Show all and collapse all controls
 
 --Account & Bus Switching--
-Logout confirmation
-Bus switching and logout in detailed profile
+Logout confirmation // Bus switching and logout in detailed profile
 
 
 --Moderators & Crew--
 Moderator and crew list separation
 
-
-
+  
 ---Minor Updates
 
 --Profile Info--
-Local profile edit and reset
-Dynamic notice badge
-
+Local profile edit and reset .. Dynamic notice badge
 
 --Footer & Layout--
 Footer and credit line polish
-
 
 --Complaints & Notices--
 Complaint submission and notice modal hardening",
