@@ -2,48 +2,45 @@
   "versionCode": 2,
   "versionName": "1.2",
   "forceUpdate": false,
-  "releaseNotes": "## DCU Bus — Update Log (December 28, 2026)
+  "releaseNotes": "
+--Major Updates--
+--Profile & Navigation--
+ Detailed profile back flow
+Complaint box navigation stability
 
-### Major Updates
-
-* **Profile & Navigation**
-* Detailed profile back flow
-* Complaint box navigation stability
-
-
-* **Theme & Live Screen**
-* Animated dark/light mode switch
-* Live screen animations
-* Sound effects integration
+--Theme & Live Screen--
+Animated dark/light mode switch
+Live screen animations
+Sound effects integration
 
 
-* **Bus Rules**
-* Search and filter rules sheet
-* Show all and collapse all controls
+--Bus Rules--
+Search and filter rules sheet
+Show all and collapse all controls
 
 
-* **Account & Bus Switching**
-* Logout confirmation
-* Bus switching and logout in detailed profile
+--Account & Bus Switching--
+Logout confirmation
+Bus switching and logout in detailed profile
 
 
-* **Moderators & Crew**
-* Moderator and crew list separation
+--Moderators & Crew--
+Moderator and crew list separation
 
 
 
-### Minor Updates
+---Minor Updates
 
-* **Profile Info**
-* Local profile edit and reset
-* Dynamic notice badge
-
-
-* **Footer & Layout**
-* Footer and credit line polish
+--Profile Info--
+Local profile edit and reset
+Dynamic notice badge
 
 
-* **Complaints & Notices**
-* Complaint submission and notice modal hardening",
+--Footer & Layout--
+Footer and credit line polish
+
+
+--Complaints & Notices--
+Complaint submission and notice modal hardening",
   "apkUrl": "https://github.com/SadaShundori/dcubus-update/releases/download/v2/app-release.apk"
 }
