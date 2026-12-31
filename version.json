@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "5.2",
+  "versionCode": 1,
+  "versionName": "0.2",
   "forceUpdate": false,
   "releaseNotes": "-- Major Updates --\n\n• Navigation & Tabs: Bouncy swipe switching across Boarding, Live Map, and Insights with smoother map pan/zoom.\n• Sign-In & Sign-Up: Smoother pop-up transitions, softer shadows, lighter borders, and easier scrolling.\n• Bus Group Chats: Real bus group chat names, clean Sent status, and animated Fire (🔥) & Gift Box (🎁) messages.\n• Profile & Complaints: Steadier back navigation from detailed profiles and the complaint box.\n• Theme & Live View: Animated dark/light switching, live screen motion, and sound effects.\n• Bus Rules: Search, filter, and expand/collapse all rules in one sheet.\n• Account & Switching: Logout confirmation plus bus switching and sign-out inside your profile.\n• Moderators & Crew: Clearer separation between moderators and crew members.\n\n-- Minor Updates --\n\n• Profile Details: Edit or reset local profile info and a dynamic notice badge.\n• Layout Polish: Cleaner footer and credit lines.\n• Stability: Tougher complaint submissions and notice pop-ups.",
   "apkUrl": "https://github.com/SadaShundori/dcubus-update/releases/download/v2/app-release.apk"
