@@ -1,7 +1,7 @@
 {
-  "versionCode": 2,
-  "versionName": "1.2",
+  "versionCode": 3,
+  "versionName": "1.3",
   "forceUpdate": false,
-  "releaseNotes": "--Major Updates--\n\n--Profile & Navigation--\nDetailed profile back flow // Complaint box navigation stability\n\n--Theme & Live Screen--\nAnimated dark/light mode switch // Live screen animations // Sound effects integration\n\n--Bus Rules--\nSearch and filter rules sheet // Show all and collapse all controls\n\n--Account & Bus Switching--\nLogout confirmation // Bus switching and logout in detailed profile\n\n--Moderators & Crew--\nModerator and crew list separation\n\n---Minor Updates---\n\n--Profile Info--\nLocal profile edit and reset .. Dynamic notice badge\n\n--Footer & Layout--\nFooter and credit line polish\n\n--Complaints & Notices--\nComplaint submission and notice modal hardening",
-  "apkUrl": "https://github.com/SadaShundori/dcubus-update/releases/download/v2/app-release.apk"
+  "releaseNotes": "-- Major Updates --\n\n• Navigation & Tabs: Bouncy swipe switching across Boarding, Live Map, and Insights with smoother map pan/zoom.\n• Sign-In & Sign-Up: Smoother pop-up transitions, softer shadows, lighter borders, and easier scrolling.\n• Bus Group Chats: Real bus group chat names, clean Sent status, and animated Fire (🔥) & Gift Box (🎁) messages.\n• Profile & Complaints: Steadier back navigation from detailed profiles and the complaint box.\n• Theme & Live View: Animated dark/light switching, live screen motion, and sound effects.\n• Bus Rules: Search, filter, and expand/collapse all rules in one sheet.\n• Account & Switching: Logout confirmation plus bus switching and sign-out inside your profile.\n• Moderators & Crew: Clearer separation between moderators and crew members.\n\n-- Minor Updates --\n\n• Profile Details: Edit or reset local profile info and a dynamic notice badge.\n• Layout Polish: Cleaner footer and credit lines.\n• Stability: Tougher complaint submissions and notice pop-ups.",
+  "apkUrl": "https://github.com/SadaShundori/dcubus-update/releases/download/v3/app-release.apk"
 }
